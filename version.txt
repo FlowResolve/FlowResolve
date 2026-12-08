@@ -1,4 +1,5 @@
-version=0.9
-url=https://t.me/FlowResolveBot
-new=Первая бета FlowResolve
-new=Пишите идеи и ошибки в бота
+version=0.9.0
+url=https://t.me/FlowResolveBot?start=update
+new=Первая бета FlowResolve для DaVinci Resolve Studio
+new=Редактор кривых и готовые анимации появления и затухания
+new=Сохранение своих пресетов и мини-окно для работы в Fusion
